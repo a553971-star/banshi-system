@@ -42,19 +42,19 @@
       "volume_multiplier": 4.0
     }
   },
-  "generated_at": "2026-12-02T08:32:42",
+  "generated_at": "2026-12-03T13:05:36",
   "data_integrity": {
     "all_synced": true,
-    "latest_date": "2026-12-01",
+    "latest_date": "2026-12-03",
     "tables": {
-      "price_history": "2026-12-01",
-      "institutional_history": "2026-12-01",
-      "margin_history": "2026-12-01"
+      "price_history": "2026-12-03",
+      "institutional_history": "2026-12-03",
+      "margin_history": "2026-12-03"
     },
     "warning": ""
   },
   "news_sentiment": null,
-  "as_of_date": "2026-12-01",
+  "as_of_date": "2026-12-03",
   "market_regime": {
     "market_score": null,
     "regime": "neutral",
@@ -65,27 +65,28 @@
     "phase": "placeholder"
   },
   "current_leader": {
-    "group_id": "ccl_pcb",
-    "group_name": "CCL/PCB材料",
-    "upstream_level": 2,
-    "cycle_bias": "mid",
+    "group_id": "abf_substrate",
+    "group_name": "ABF載板",
+    "upstream_level": 1,
+    "cycle_bias": "early",
     "theme_tags": [
-      "CCL",
-      "PCB_upstream"
+      "GPU",
+      "ASIC",
+      "AI_infra"
     ],
-    "n_members": 9,
+    "n_members": 5,
     "missing_members": [],
-    "turnover_share": 0.30139209630643277,
-    "weighted_5d_return": 14.620937881152331,
-    "heat_score": 50.34731009069808,
-    "heat_score_raw": 71.92472870099726,
+    "turnover_share": 0.2929279783134172,
+    "weighted_5d_return": 19.429006988119802,
+    "heat_score": 51.90513258,
+    "heat_score_raw": 74.1501894,
     "heat_stage": "hot",
     "heat_components": {
       "weighted_5d_return": 100.0,
       "turnover_share": 100.0,
       "leader_confirmed_breakout": 0.0,
-      "weighted_volume_expansion": 92.99234467331516,
-      "foreign_buy_concentration": 29.758770000000002
+      "weighted_volume_expansion": 100.0,
+      "foreign_buy_concentration": 41.501894
     },
     "early_rotation_score": 0.0,
     "early_rotation_score_raw": 0.0,
@@ -96,74 +97,21 @@
       "leader_first_confirmed_breakout": 0.0
     },
     "exhaustion": {
-      "score": 75.96236435049863,
-      "triggers": [
-        "foreign_flip_to_sell",
-        "leader_high_bearish"
-      ],
-      "triggers_fired": 2,
-      "risk_level": "high",
-      "recommended_action": "減碼觀望"
+      "score": 37.0750947,
+      "triggers": [],
+      "triggers_fired": 0,
+      "risk_level": "low",
+      "recommended_action": "持有"
     },
     "lifecycle": {
-      "lag_diff": 6.891438098445443,
-      "leaders_return_5d": 17.364733347165153,
-      "second_return_5d": 10.47329524871971,
-      "elastic_return_5d": 10.937791363853494,
-      "lifecycle_stage": "early"
+      "lag_diff": 4.703600800718888,
+      "leaders_return_5d": 22.554528484272076,
+      "second_return_5d": 17.850927683553188,
+      "elastic_return_5d": 8.564231738035264,
+      "lifecycle_stage": "mid_early"
     }
   },
   "next_candidates": [
-    {
-      "group_id": "abf_substrate",
-      "group_name": "ABF載板",
-      "upstream_level": 1,
-      "cycle_bias": "early",
-      "theme_tags": [
-        "GPU",
-        "ASIC",
-        "AI_infra"
-      ],
-      "n_members": 5,
-      "missing_members": [],
-      "turnover_share": 0.271180126933596,
-      "weighted_5d_return": 15.634212756374666,
-      "heat_score": 50.23698862,
-      "heat_score_raw": 71.7671266,
-      "heat_stage": "hot",
-      "heat_components": {
-        "weighted_5d_return": 100.0,
-        "turnover_share": 100.0,
-        "leader_confirmed_breakout": 0.0,
-        "weighted_volume_expansion": 100.0,
-        "foreign_buy_concentration": 17.671266000000003
-      },
-      "early_rotation_score": 4.199999999999999,
-      "early_rotation_score_raw": 6.0,
-      "early_components": {
-        "foreign_continuous_buy": 0.0,
-        "volume_up_price_flat": 20.0,
-        "cba_b_ratio": 0.0,
-        "leader_first_confirmed_breakout": 0.0
-      },
-      "exhaustion": {
-        "score": 75.88356329999999,
-        "triggers": [
-          "leader_volume_no_price",
-          "foreign_flip_to_sell"
-        ],
-        "triggers_fired": 2,
-        "risk_level": "high",
-        "recommended_action": "減碼觀望"
-      },
-      "lifecycle": {
-        "lag_diff": 0.750055925016266,
-        "leaders_return_5d": 17.15896680460136,
-        "second_return_5d": 16.408910879585093,
-        "elastic_return_5d": 4.116865869853918,
-        "lifecycle_stage": "mid_late"
-      }
-    },
     {
       "group_id": "silicon_wafer",
       "group_name": "矽晶圓",
@@ -175,17 +123,17 @@
       ],
       "n_members": 5,
       "missing_members": [],
-      "turnover_share": 0.04166503944764936,
-      "weighted_5d_return": 10.806986111816778,
-      "heat_score": 31.49978308637681,
-      "heat_score_raw": 44.999690123395446,
+      "turnover_share": 0.03356419858365394,
+      "weighted_5d_return": 16.49851313312262,
+      "heat_score": 30.83613994873427,
+      "heat_score_raw": 44.05162849819182,
       "heat_stage": "warming",
       "heat_components": {
         "weighted_5d_return": 100.0,
-        "turnover_share": 20.83251972382468,
+        "turnover_share": 16.78209929182697,
         "leader_confirmed_breakout": 0.0,
-        "weighted_volume_expansion": 31.368141282928516,
-        "foreign_buy_concentration": 50.863389999999995
+        "weighted_volume_expansion": 34.662088501567176,
+        "foreign_buy_concentration": 46.567904
       },
       "early_rotation_score": 0.0,
       "early_rotation_score_raw": 0.0,
@@ -196,21 +144,20 @@
         "leader_first_confirmed_breakout": 0.0
       },
       "exhaustion": {
-        "score": 62.49984506169773,
+        "score": 42.02581424909591,
         "triggers": [
-          "foreign_flip_to_sell",
-          "leader_high_bearish"
+          "foreign_flip_to_sell"
         ],
-        "triggers_fired": 2,
-        "risk_level": "high",
-        "recommended_action": "減碼觀望"
+        "triggers_fired": 1,
+        "risk_level": "medium",
+        "recommended_action": "提高警覺"
       },
       "lifecycle": {
-        "lag_diff": 2.537848245830414,
-        "leaders_return_5d": 11.453798039909538,
-        "second_return_5d": 8.915949794079124,
-        "elastic_return_5d": 5.319148936170213,
-        "lifecycle_stage": "mid_early"
+        "lag_diff": -3.4153676774011394,
+        "leaders_return_5d": 16.08261636467036,
+        "second_return_5d": 19.4979840420715,
+        "elastic_return_5d": 7.6655052264808345,
+        "lifecycle_stage": "late"
       }
     },
     {
@@ -226,17 +173,17 @@
       "missing_members": [
         "6124"
       ],
-      "turnover_share": 0.06350862117417377,
-      "weighted_5d_return": 9.952677019362504,
-      "heat_score": 39.33114004034331,
-      "heat_score_raw": 56.18734291477615,
+      "turnover_share": 0.10368652551711247,
+      "weighted_5d_return": 22.234471350246743,
+      "heat_score": 39.51952953767964,
+      "heat_score_raw": 56.456470768113775,
       "heat_stage": "hot",
       "heat_components": {
-        "weighted_5d_return": 99.76338509681253,
-        "turnover_share": 31.754310587086888,
+        "weighted_5d_return": 100.0,
+        "turnover_share": 51.843262758556236,
         "leader_confirmed_breakout": 0.0,
-        "weighted_volume_expansion": 91.2091982597378,
-        "foreign_buy_concentration": 46.3837
+        "weighted_volume_expansion": 55.41752452316471,
+        "foreign_buy_concentration": 51.83026400000001
       },
       "early_rotation_score": 0.0,
       "early_rotation_score_raw": 0.0,
@@ -247,26 +194,72 @@
         "leader_first_confirmed_breakout": 0.0
       },
       "exhaustion": {
-        "score": 48.093671457388076,
+        "score": 48.22823538405689,
         "triggers": [
-          "leader_high_bearish"
+          "foreign_flip_to_sell"
         ],
         "triggers_fired": 1,
         "risk_level": "medium",
         "recommended_action": "提高警覺"
       },
       "lifecycle": {
-        "lag_diff": 8.436608022897104,
-        "leaders_return_5d": 9.813616771778616,
-        "second_return_5d": 1.3770087488815113,
-        "elastic_return_5d": 16.72377836121384,
-        "lifecycle_stage": "early"
+        "lag_diff": 4.774801730568383,
+        "leaders_return_5d": 11.377669834388513,
+        "second_return_5d": 6.60286810382013,
+        "elastic_return_5d": 39.99635887913012,
+        "lifecycle_stage": "mid_early"
+      }
+    },
+    {
+      "group_id": "power",
+      "group_name": "電源",
+      "upstream_level": 3,
+      "cycle_bias": "mid",
+      "theme_tags": [
+        "HVDC",
+        "power_rack"
+      ],
+      "n_members": 5,
+      "missing_members": [],
+      "turnover_share": 0.1202259429461566,
+      "weighted_5d_return": 12.048201214999846,
+      "heat_score": 37.38985150990438,
+      "heat_score_raw": 53.4140735855777,
+      "heat_stage": "warming",
+      "heat_components": {
+        "weighted_5d_return": 100.0,
+        "turnover_share": 60.1129714730783,
+        "leader_confirmed_breakout": 0.0,
+        "weighted_volume_expansion": 51.029744782054166,
+        "foreign_buy_concentration": 7.31369
+      },
+      "early_rotation_score": 0.0,
+      "early_rotation_score_raw": 0.0,
+      "early_components": {
+        "foreign_continuous_buy": 0.0,
+        "volume_up_price_flat": 0.0,
+        "cba_b_ratio": 0.0,
+        "leader_first_confirmed_breakout": 0.0
+      },
+      "exhaustion": {
+        "score": 26.70703679278885,
+        "triggers": [],
+        "triggers_fired": 0,
+        "risk_level": "low",
+        "recommended_action": "持有"
+      },
+      "lifecycle": {
+        "lag_diff": -5.457877191525208,
+        "leaders_return_5d": 10.267857142857142,
+        "second_return_5d": 15.72573433438235,
+        "elastic_return_5d": 22.161006639862514,
+        "lifecycle_stage": "late"
       }
     }
   ],
   "rotation_signal": {
-    "probability": "low",
-    "signals_count": 1,
+    "probability": "none",
+    "signals_count": 0,
     "signal_multiplier_applied": 0.7
   },
   "all_groups": [
@@ -282,42 +275,39 @@
       ],
       "n_members": 5,
       "missing_members": [],
-      "turnover_share": 0.271180126933596,
-      "weighted_5d_return": 15.634212756374666,
-      "heat_score": 50.23698862,
-      "heat_score_raw": 71.7671266,
+      "turnover_share": 0.2929279783134172,
+      "weighted_5d_return": 19.429006988119802,
+      "heat_score": 51.90513258,
+      "heat_score_raw": 74.1501894,
       "heat_stage": "hot",
       "heat_components": {
         "weighted_5d_return": 100.0,
         "turnover_share": 100.0,
         "leader_confirmed_breakout": 0.0,
         "weighted_volume_expansion": 100.0,
-        "foreign_buy_concentration": 17.671266000000003
+        "foreign_buy_concentration": 41.501894
       },
-      "early_rotation_score": 4.199999999999999,
-      "early_rotation_score_raw": 6.0,
+      "early_rotation_score": 0.0,
+      "early_rotation_score_raw": 0.0,
       "early_components": {
         "foreign_continuous_buy": 0.0,
-        "volume_up_price_flat": 20.0,
+        "volume_up_price_flat": 0.0,
         "cba_b_ratio": 0.0,
         "leader_first_confirmed_breakout": 0.0
       },
       "exhaustion": {
-        "score": 75.88356329999999,
-        "triggers": [
-          "leader_volume_no_price",
-          "foreign_flip_to_sell"
-        ],
-        "triggers_fired": 2,
-        "risk_level": "high",
-        "recommended_action": "減碼觀望"
+        "score": 37.0750947,
+        "triggers": [],
+        "triggers_fired": 0,
+        "risk_level": "low",
+        "recommended_action": "持有"
       },
       "lifecycle": {
-        "lag_diff": 0.750055925016266,
-        "leaders_return_5d": 17.15896680460136,
-        "second_return_5d": 16.408910879585093,
-        "elastic_return_5d": 4.116865869853918,
-        "lifecycle_stage": "mid_late"
+        "lag_diff": 4.703600800718888,
+        "leaders_return_5d": 22.554528484272076,
+        "second_return_5d": 17.850927683553188,
+        "elastic_return_5d": 8.564231738035264,
+        "lifecycle_stage": "mid_early"
       }
     },
     {
@@ -331,17 +321,17 @@
       ],
       "n_members": 5,
       "missing_members": [],
-      "turnover_share": 0.04166503944764936,
-      "weighted_5d_return": 10.806986111816778,
-      "heat_score": 31.49978308637681,
-      "heat_score_raw": 44.999690123395446,
+      "turnover_share": 0.03356419858365394,
+      "weighted_5d_return": 16.49851313312262,
+      "heat_score": 30.83613994873427,
+      "heat_score_raw": 44.05162849819182,
       "heat_stage": "warming",
       "heat_components": {
         "weighted_5d_return": 100.0,
-        "turnover_share": 20.83251972382468,
+        "turnover_share": 16.78209929182697,
         "leader_confirmed_breakout": 0.0,
-        "weighted_volume_expansion": 31.368141282928516,
-        "foreign_buy_concentration": 50.863389999999995
+        "weighted_volume_expansion": 34.662088501567176,
+        "foreign_buy_concentration": 46.567904
       },
       "early_rotation_score": 0.0,
       "early_rotation_score_raw": 0.0,
@@ -352,21 +342,20 @@
         "leader_first_confirmed_breakout": 0.0
       },
       "exhaustion": {
-        "score": 62.49984506169773,
+        "score": 42.02581424909591,
         "triggers": [
-          "foreign_flip_to_sell",
-          "leader_high_bearish"
+          "foreign_flip_to_sell"
         ],
-        "triggers_fired": 2,
-        "risk_level": "high",
-        "recommended_action": "減碼觀望"
+        "triggers_fired": 1,
+        "risk_level": "medium",
+        "recommended_action": "提高警覺"
       },
       "lifecycle": {
-        "lag_diff": 2.537848245830414,
-        "leaders_return_5d": 11.453798039909538,
-        "second_return_5d": 8.915949794079124,
-        "elastic_return_5d": 5.319148936170213,
-        "lifecycle_stage": "mid_early"
+        "lag_diff": -3.4153676774011394,
+        "leaders_return_5d": 16.08261636467036,
+        "second_return_5d": 19.4979840420715,
+        "elastic_return_5d": 7.6655052264808345,
+        "lifecycle_stage": "late"
       }
     },
     {
@@ -382,17 +371,17 @@
       "missing_members": [
         "6124"
       ],
-      "turnover_share": 0.06350862117417377,
-      "weighted_5d_return": 9.952677019362504,
-      "heat_score": 39.33114004034331,
-      "heat_score_raw": 56.18734291477615,
+      "turnover_share": 0.10368652551711247,
+      "weighted_5d_return": 22.234471350246743,
+      "heat_score": 39.51952953767964,
+      "heat_score_raw": 56.456470768113775,
       "heat_stage": "hot",
       "heat_components": {
-        "weighted_5d_return": 99.76338509681253,
-        "turnover_share": 31.754310587086888,
+        "weighted_5d_return": 100.0,
+        "turnover_share": 51.843262758556236,
         "leader_confirmed_breakout": 0.0,
-        "weighted_volume_expansion": 91.2091982597378,
-        "foreign_buy_concentration": 46.3837
+        "weighted_volume_expansion": 55.41752452316471,
+        "foreign_buy_concentration": 51.83026400000001
       },
       "early_rotation_score": 0.0,
       "early_rotation_score_raw": 0.0,
@@ -403,20 +392,20 @@
         "leader_first_confirmed_breakout": 0.0
       },
       "exhaustion": {
-        "score": 48.093671457388076,
+        "score": 48.22823538405689,
         "triggers": [
-          "leader_high_bearish"
+          "foreign_flip_to_sell"
         ],
         "triggers_fired": 1,
         "risk_level": "medium",
         "recommended_action": "提高警覺"
       },
       "lifecycle": {
-        "lag_diff": 8.436608022897104,
-        "leaders_return_5d": 9.813616771778616,
-        "second_return_5d": 1.3770087488815113,
-        "elastic_return_5d": 16.72377836121384,
-        "lifecycle_stage": "early"
+        "lag_diff": 4.774801730568383,
+        "leaders_return_5d": 11.377669834388513,
+        "second_return_5d": 6.60286810382013,
+        "elastic_return_5d": 39.99635887913012,
+        "lifecycle_stage": "mid_early"
       }
     },
     {
@@ -430,17 +419,17 @@
       ],
       "n_members": 5,
       "missing_members": [],
-      "turnover_share": 0.10909148322486327,
-      "weighted_5d_return": 12.625452800719852,
-      "heat_score": 36.964318180085435,
-      "heat_score_raw": 52.80616882869348,
+      "turnover_share": 0.1202259429461566,
+      "weighted_5d_return": 12.048201214999846,
+      "heat_score": 37.38985150990438,
+      "heat_score_raw": 53.4140735855777,
       "heat_stage": "warming",
       "heat_components": {
         "weighted_5d_return": 100.0,
-        "turnover_share": 54.54574161243164,
+        "turnover_share": 60.1129714730783,
         "leader_confirmed_breakout": 0.0,
-        "weighted_volume_expansion": 61.13155617057045,
-        "foreign_buy_concentration": 0.0
+        "weighted_volume_expansion": 51.029744782054166,
+        "foreign_buy_concentration": 7.31369
       },
       "early_rotation_score": 0.0,
       "early_rotation_score_raw": 0.0,
@@ -451,18 +440,18 @@
         "leader_first_confirmed_breakout": 0.0
       },
       "exhaustion": {
-        "score": 26.40308441434674,
+        "score": 26.70703679278885,
         "triggers": [],
         "triggers_fired": 0,
         "risk_level": "low",
         "recommended_action": "持有"
       },
       "lifecycle": {
-        "lag_diff": 2.0274879239281427,
-        "leaders_return_5d": 7.373271889400922,
-        "second_return_5d": 5.345783965472779,
-        "elastic_return_5d": 30.819549169518,
-        "lifecycle_stage": "mid_early"
+        "lag_diff": -5.457877191525208,
+        "leaders_return_5d": 10.267857142857142,
+        "second_return_5d": 15.72573433438235,
+        "elastic_return_5d": 22.161006639862514,
+        "lifecycle_stage": "late"
       }
     },
     {
@@ -476,17 +465,17 @@
       ],
       "n_members": 9,
       "missing_members": [],
-      "turnover_share": 0.30139209630643277,
-      "weighted_5d_return": 14.620937881152331,
-      "heat_score": 50.34731009069808,
-      "heat_score_raw": 71.92472870099726,
+      "turnover_share": 0.29537422147674575,
+      "weighted_5d_return": 22.028632753843542,
+      "heat_score": 49.910263074556745,
+      "heat_score_raw": 71.30037582079535,
       "heat_stage": "hot",
       "heat_components": {
         "weighted_5d_return": 100.0,
         "turnover_share": 100.0,
         "leader_confirmed_breakout": 0.0,
-        "weighted_volume_expansion": 92.99234467331516,
-        "foreign_buy_concentration": 29.758770000000002
+        "weighted_volume_expansion": 88.65597613863571,
+        "foreign_buy_concentration": 30.019794
       },
       "early_rotation_score": 0.0,
       "early_rotation_score_raw": 0.0,
@@ -497,21 +486,18 @@
         "leader_first_confirmed_breakout": 0.0
       },
       "exhaustion": {
-        "score": 75.96236435049863,
-        "triggers": [
-          "foreign_flip_to_sell",
-          "leader_high_bearish"
-        ],
-        "triggers_fired": 2,
-        "risk_level": "high",
-        "recommended_action": "減碼觀望"
+        "score": 35.650187910397676,
+        "triggers": [],
+        "triggers_fired": 0,
+        "risk_level": "low",
+        "recommended_action": "持有"
       },
       "lifecycle": {
-        "lag_diff": 6.891438098445443,
-        "leaders_return_5d": 17.364733347165153,
-        "second_return_5d": 10.47329524871971,
-        "elastic_return_5d": 10.937791363853494,
-        "lifecycle_stage": "early"
+        "lag_diff": -8.448793603942413,
+        "leaders_return_5d": 18.73592215613047,
+        "second_return_5d": 27.184715760072883,
+        "elastic_return_5d": 24.243963887534623,
+        "lifecycle_stage": "late"
       }
     },
     {
@@ -526,17 +512,17 @@
       ],
       "n_members": 10,
       "missing_members": [],
-      "turnover_share": 0.12199756358435103,
-      "weighted_5d_return": 10.656271592620978,
-      "heat_score": 42.97153614658631,
-      "heat_score_raw": 61.387908780837584,
+      "turnover_share": 0.09182481535191483,
+      "weighted_5d_return": 13.028121045470519,
+      "heat_score": 39.6353513856854,
+      "heat_score_raw": 56.621930550979144,
       "heat_stage": "hot",
       "heat_components": {
         "weighted_5d_return": 100.0,
-        "turnover_share": 60.998781792175514,
+        "turnover_share": 45.91240767595742,
         "leader_confirmed_breakout": 0.0,
-        "weighted_volume_expansion": 87.41290221862471,
-        "foreign_buy_concentration": 30.26278
+        "weighted_volume_expansion": 72.17605754659863,
+        "foreign_buy_concentration": 43.1742
       },
       "early_rotation_score": 0.0,
       "early_rotation_score_raw": 0.0,
@@ -547,20 +533,17 @@
         "leader_first_confirmed_breakout": 0.0
       },
       "exhaustion": {
-        "score": 70.6939543904188,
-        "triggers": [
-          "foreign_flip_to_sell",
-          "leader_high_bearish"
-        ],
-        "triggers_fired": 2,
-        "risk_level": "high",
-        "recommended_action": "減碼觀望"
+        "score": 28.310965275489572,
+        "triggers": [],
+        "triggers_fired": 0,
+        "risk_level": "low",
+        "recommended_action": "持有"
       },
       "lifecycle": {
-        "lag_diff": 1.1425400656262852,
-        "leaders_return_5d": 9.334727624011398,
-        "second_return_5d": 8.192187558385113,
-        "elastic_return_5d": 12.51735831980204,
+        "lag_diff": -1.2786451074140501,
+        "leaders_return_5d": 18.53606802384943,
+        "second_return_5d": 19.81471313126348,
+        "elastic_return_5d": 4.287731075626037,
         "lifecycle_stage": "mid_late"
       }
     },
@@ -576,17 +559,17 @@
       ],
       "n_members": 7,
       "missing_members": [],
-      "turnover_share": 0.0911650693289338,
-      "weighted_5d_return": 3.2510982770459442,
-      "heat_score": 29.114258982919125,
-      "heat_score_raw": 41.591798547027324,
+      "turnover_share": 0.06239631781099918,
+      "weighted_5d_return": 2.823929167549637,
+      "heat_score": 30.620109426672077,
+      "heat_score_raw": 43.7430134666744,
       "heat_stage": "warming",
       "heat_components": {
-        "weighted_5d_return": 66.25549138522972,
-        "turnover_share": 45.5825346644669,
+        "weighted_5d_return": 64.11964583774818,
+        "turnover_share": 31.198158905499586,
         "leader_confirmed_breakout": 0.0,
-        "weighted_volume_expansion": 68.79678310227789,
-        "foreign_buy_concentration": 0.0
+        "weighted_volume_expansion": 44.71719992650031,
+        "foreign_buy_concentration": 100.0
       },
       "early_rotation_score": 0.0,
       "early_rotation_score_raw": 0.0,
@@ -597,17 +580,19 @@
         "leader_first_confirmed_breakout": 0.0
       },
       "exhaustion": {
-        "score": 20.795899273513662,
-        "triggers": [],
-        "triggers_fired": 0,
-        "risk_level": "low",
-        "recommended_action": "持有"
+        "score": 41.8715067333372,
+        "triggers": [
+          "foreign_flip_to_sell"
+        ],
+        "triggers_fired": 1,
+        "risk_level": "medium",
+        "recommended_action": "提高警覺"
       },
       "lifecycle": {
-        "lag_diff": -6.460357883498618,
-        "leaders_return_5d": -0.584792722363898,
-        "second_return_5d": 5.875565161134721,
-        "elastic_return_5d": 0.4899072843205598,
+        "lag_diff": 1.6769237787895523,
+        "leaders_return_5d": 3.7824637348426347,
+        "second_return_5d": 2.1055399560530823,
+        "elastic_return_5d": 2.2711777881578836,
         "lifecycle_stage": "mid_late"
       }
     }
